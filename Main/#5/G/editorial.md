@@ -24,13 +24,13 @@
 
 特殊情况 $2$：$n=2$，此时可以直接枚举划分方案。设所划分的 $2$ 组（每组 $2$ 个）点分别是 $X_1,X_2$（$X_1 \in \alpha,X_2 \in \alpha$）和 $Y_1,Y_2$（$Y_1 \in \beta,Y_2 \in \beta$），并用 $l_1$ 代指直线 $X_1X_2$，$l_2$ 代指直线 $Y_1Y_2$。由立体几何基本事实 2（或者[此处](https://baike.baidu.com/item/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/1365715#5)的公理 1）的[推论](https://easylearn.baidu.com/edu-page/tiangong/questiondetail?id=1727646960247594674&fr=search)——直线与平面相交有且只有一个公共点，可知 $l_1 \subset \alpha,l_2 \subset \beta$。实际上，这个划分方案合法，当且仅当 $l_1$ 和 $l_2$ 平行或[异面](https://baike.baidu.com/item/%E5%BC%82%E9%9D%A2%E7%9B%B4%E7%BA%BF/10670021)。
 
-> 当 $l_1$ 和 $l_2$ 平行时，由[立体几何基本事实推论 3](https://easylearn.baidu.com/edu-page/tiangong/questiondetail?id=1729570457280784270&fr=search)，同时满足 $l_1 \subset \gamma$ 和 $l_2 \subset \gamma$ 的平面 $\gamma$ 有且只有一个。过直线 $l_1$ 作平面 $\alpha \perp \gamma$，过直线 $l_2$ 作平面 $\alpha \perp \gamma$，就可以得到满足要求的一组平面 $\alpha$ 和 $\beta$。
+> 当 $l_1$ 和 $l_2$ 平行时，由[立体几何基本事实推论 3](https://easylearn.baidu.com/edu-page/tiangong/questiondetail?id=1729570457280784270&fr=search)，同时满足 $l_1 \subset \gamma$ 和 $l_2 \subset \gamma$ 的平面 $\gamma$ 有且只有一个。过直线 $l_1$ 作平面 $\alpha \perp \gamma$，过直线 $l_2$ 作平面 $\beta \perp \gamma$，就可以得到满足要求的一组平面 $\alpha$ 和 $\beta$。
 >
 > 当 $l_1$ 和 $l_2$ 异面时，过点 $X_2$ 作直线 $l_3\ /\!/\ l_2$，过点 $Y_2$ 作直线 $l_4\ /\!/\ l_1$，那么同时满足 $l_1 \subset \alpha$、$l_3 \subset \alpha$、$l_2 \subset \beta$、$l_4 \subset \beta$、$l_3 \subset \gamma$、$l_2 \subset \gamma$、$l_4 \subset \delta$、$l_1 \subset \delta$ 的平面 $\alpha,\beta,\gamma,\delta$ 都是唯一确定的。根据[线面平行的判定定理](https://baike.baidu.com/item/%E7%BA%BF%E9%9D%A2%E5%B9%B3%E8%A1%8C/8509225#1)和[面面平行的判定定理](https://baike.baidu.com/item/%E9%9D%A2%E9%9D%A2%E5%B9%B3%E8%A1%8C/714242#1)，由 $l_1\ /\!/\ l_4$ 可知 $l_1\ /\!/\ \beta$，由 $l_3\ /\!/\ l_2$ 可知 $l_3\ /\!/\ \beta$，从而 $\alpha\ /\!/\ \beta$——我们得到了满足要求的一组平面 $\alpha$ 和 $\beta$。
 >
 > 当 $l_1$ 和 $l_2$ 相交时，设 $l_1$ 和 $l_2$ 的交点是 $Z$，那么由 $Z \in l_1,Z \in l_2$ 和 $l_1 \subset \alpha,l_2 \subset \beta$，可知 $Z \in \alpha,Z \in \beta$——这与 $\alpha\ /\!/\ \beta$ 矛盾。也就是说，$l_1$ 和 $l_2$ 相交时，不存在满足要求的平面 $\alpha$ 和 $\beta$。
 
-特殊情况 $3$：如果数据中存在 $m$ 点共线（即存在 $A_3,A_4,\ldots,A_n$ 满足 $A_i \in l(A_1,A_2)$，其中 $m \ge 3$），那么在所有合法的构造中，这 $m$ 个点一定落在同一个平面上。
+特殊情况 $3$：如果数据中存在 $m$ 点共线（即存在 $A_3,A_4,\ldots,A_m$ 满足 $A_i \in l(A_1,A_2)$，其中 $m \ge 3$），那么在所有合法的构造中，这 $m$ 个点一定落在同一个平面上。
 
 > 让我们考虑使用反证法证明上述断言的正确性——让我们先假设上述断言是不正确的。
 >
